@@ -1,0 +1,78 @@
+/* =============================== */
+/* Reset */
+/* =============================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body,
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+p,
+button,
+figure,
+blockquote,
+dl,
+dd {
+    margin: 0;
+    padding: 0;
+}
+/* =============================== */
+/* Global Rules */
+/* =============================== */
+body {
+    display: grid;
+    place-items: center;
+    min-height: 100dvh;
+    font-family: 'Outfit', sans-serif;
+    background-color: hsl(212, 45%, 89%);
+}
+
+img,
+picture,
+svg {
+    display: block;
+    max-inline-size: 100%;
+    block-size: auto;
+}
+/* =============================== */
+/* Card */
+/* =============================== */
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5625rem;
+    inline-size: 20rem;
+    padding: 1rem;
+    background-color: hsl(0, 0%, 100%);
+    text-align: center;
+    border-radius: 20px;
+
+    img {
+        border-radius: 10px;
+    }
+}
+
+.card-text {
+    display: flex;
+    flex-direction: column;
+    gap: 0.9375rem;
+}
+.card-header {
+    font-size: 1.375rem;
+    color: hsl(218, 44%, 22%);
+    font-weight: 700;
+}
+
+.card-paragraph {
+    font-size: 0.9375rem;
+    font-weight: 400;
+    color: hsl(216, 15%, 48%);
+    line-height: 1.6;
+}
